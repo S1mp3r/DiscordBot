@@ -1,1 +1,3 @@
-Discord bot to my personal server
+# Discord bot to my personal server
+
+(W.I.P)
